@@ -1,0 +1,2 @@
+$ find /root/copilot-worktrees -maxdepth 3 -type f -name android.yml -print 2>/dev/null | sort
+<shellId: 0 completed with exit code 0>
